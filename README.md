@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.0.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.1.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -120,7 +120,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.0.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.1.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -133,6 +133,10 @@ Get-FileHash ".\SCAR.Optimizer_1.0.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.1.0
+- Added **One-Click Full Tweak (`Full Tweak`)** unified 6-pillar optimizer (**Windows + CPU + RAM + GPU Driver + Storage + Network**) with 3 hardware-guarded plans (`Full Safe Boost`, `Full Pro Gaming`, `Full Extreme Max`), combined estimated improvement percentages, live 6-stage progress bar, toggleable pillar cards, Overall Optimization `%` progress bar, single-UAC **Run as Admin** relaunch, optional **System Restore Point**, one-click **Restore All Defaults**, and confirmed **Restart PC Now**.
+- Updated **README** for proprietary closed-source distribution via official GitHub Releases.
 
 ### v1.0.0
 - Full release of **SCAR Optimizer** with PC resource analysis, multi-launcher + SteamDB game scanning, all-genre direct GPU driver + iGPU fallback graphics tuning, safe backup manager, low-overhead live monitor & background auto-tuner.
