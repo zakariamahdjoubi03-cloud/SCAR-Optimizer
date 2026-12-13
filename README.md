@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.1.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.2.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -87,7 +87,8 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 - **6 Languages with Full RTL/LTR Support:** **Arabic (`ar`)**, **English (`en`)**, **French (`fr`)**, **German (`de`)**, **Turkish (`tr`)**, and **Spanish (`es`)** — including a pre-install language selector in the Windows NSIS installer that carries over automatically on first launch.
 - **Dark, Light & System Default Themes:** Clean Graphite desktop interface supporting **Dark**, **Light**, and automatic **System Default** theme switching.
 - **Windows Startup & System Tray:** Supports **Start with Windows** and **Keep launcher running when closed** (minimizes to System Tray on close, and starts silently minimized in the tray after a PC restart when both options are enabled).
-- **Automatic Startup Update Check & Mandatory In-App Updater:** Automatically checks for newer versions on launch (`UPDATE_CHECK_URL` ready for GitHub Releases API or custom JSON manifests); if an update is available, a mandatory update screen prevents using outdated builds and downloads & launches the new installer directly inside the app with a live progress bar.
+- **Automatic Startup Update Check & Mandatory In-App Updater:** Automatically checks for newer versions on launch (`UPDATE_CHECK_URL` connected to GitHub Releases API); if an update is available, a mandatory update screen prevents using outdated builds and downloads & launches the new installer directly inside the app with a live progress bar.
+- **Startup Welcome Modal (5s Auto-Close):** Displays a compact 6-language welcome dialog confirming SCAR Optimizer is **100% Free** (with an anti-scam notice and direct Discord support/feedback link + copy button), auto-closing after 5 seconds (pauses on hover) or manually, with a **"Don't show again"** preference and a shortcut in Settings.
 
 ---
 
@@ -120,7 +121,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.1.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.2.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -133,6 +134,12 @@ Get-FileHash ".\SCAR.Optimizer_1.1.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.2.0
+- Added **Startup Welcome Modal** (`100% Free` badge, developer credit, Anti-Scam Notice, direct **Contact SCAR on Discord** + **Copy Link** buttons, 5-second auto-close with pause-on-hover, **Don't show again** checkbox, and a **Show Welcome Screen** shortcut in Settings) in all 6 languages.
+- Upgraded **Full Tweak** pillar cards to dynamically update per-plan applied/pending counts, progress bars, and expandable per-plan tweak change previews whenever switching between **Plan 1**, **Plan 2**, and **Plan 3**, plus a live pending count on **Apply Full Tweak**.
+- Eliminated brief CMD window flashes when opening **Windows Tweaks** and **Full Tweak** (`CREATE_NO_WINDOW` applied across all background PowerShell / `powercfg` calls).
+- Hardened Windows installer delivery: switched NSIS installer to **Per-Machine (`C:\Program Files\SCAR Optimizer`)**, optimized Rust release profile (`opt-level = 3`), and tuned frontend build entropy to minimize false-positive antivirus flags.
 
 ### v1.1.0
 - Added **One-Click Full Tweak (`Full Tweak`)** unified 6-pillar optimizer (**Windows + CPU + RAM + GPU Driver + Storage + Network**) with 3 hardware-guarded plans (`Full Safe Boost`, `Full Pro Gaming`, `Full Extreme Max`), combined estimated improvement percentages, live 6-stage progress bar, toggleable pillar cards, Overall Optimization `%` progress bar, single-UAC **Run as Admin** relaunch, optional **System Restore Point**, one-click **Restore All Defaults**, and confirmed **Restart PC Now**.
