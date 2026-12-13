@@ -19,6 +19,11 @@
 - **PC Readiness Score (`S`–`D`):** Computes a 0–100 hardware readiness score with actionable pre-game optimization recommendations.
 - **Background Resource Manager:** Identifies heavy background applications consuming RAM/CPU and lets you safely close individual apps or close all at once directly from the UI (automatically protecting essential Windows processes and WebView2).
 
+### 1.5. One-Click Full Tweak (`Full Tweak`)
+- **Unified 6-Pillar Optimizer:** Applies **Windows + CPU + RAM + GPU Driver + Storage + Network** optimizations in one safe, sequential, hardware-guarded pass with live 6-stage progress (`full-tweak-progress`) and an **Overall PC Optimization Progress %** bar.
+- **3 Unified Plans with Combined Estimated Gains:** **Full Safe Boost (100% Safe)**, **Full Pro Gaming (Recommended)**, and **Full Extreme Max** — each displaying combined hardware-calibrated estimates (`Avg FPS`, `1% Low`, `Latency`, `Free RAM`).
+- **Full Control & Safety:** Toggle any of the 6 pillars on/off before applying, one-click **Run as Admin (Single UAC)** relaunch to avoid repeated prompts, optional **Windows System Restore Point**, one-click **Restore All Defaults** across all 6 pillars, and confirmed **Restart PC Now** when reboot-required tweaks are applied.
+
 ### 2. Multi-Launcher Game Library & SteamDB Integration
 - **Universal Launcher Discovery:** Automatically scans installed games from **Steam**, **Epic Games**, **Ubisoft Connect**, **EA App**, **Rockstar Games Launcher**, **GOG Galaxy**, **Xbox / PC Game Pass**, **Battle.net**, **Riot Games**, plus custom manual folders.
 - **SteamDB Primary Reference:** Enriches games with real SteamDB / Steam Store categories and genres (cached locally), filters out non-game utilities (e.g., Wallpaper Engine, Lossless Scaling, Xbox GameSave folders), and classifies titles into **Story Mode**, **Online / Multiplayer**, **Simulation**, and **Single-Player**.
@@ -97,32 +102,31 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 
 ---
 
-## Installation & Building
+## Download & Installation
 
-### Pre-Built Windows Installers
-All hardened release builds are automatically organized inside the [`FOR INSTALL/`](./FOR%20INSTALL/) directory (with `SHA256SUMS.txt` verification hashes):
-- **EXE Installer (Recommended — includes 6-language selector):** `FOR INSTALL/EXE/SCAR Optimizer_1.0.0_x64-setup.exe`
-- **MSI Installer:** `FOR INSTALL/MSI/SCAR Optimizer_1.0.0_x64_en-US.msi`
-- **Checksums:** `FOR INSTALL/SHA256SUMS.txt`
+> **Note:** SCAR Optimizer is distributed as **proprietary, pre-built Windows installers** only. Source code is not publicly distributed.
 
-### Development
-```bash
-npm install
-npm run tauri dev
+### 1. Download Official Installer
+Download the latest official release from **[GitHub Releases](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)**:
+- **EXE Installer (Recommended — includes 6-language setup):** `SCAR.Optimizer_x.x.x_x64-setup.exe`
+- **MSI Installer (Windows Installer package):** `SCAR.Optimizer_x.x.x_x64_en-US.msi`
+- **Checksums:** `SHA256SUMS.txt`
+
+### 2. Install & Launch
+1. Run the downloaded `.exe` (or `.msi`) installer and select your preferred language (`العربية`, `English`, `Français`, `Deutsch`, `Türkçe`, or `Español`).
+2. Launch **SCAR Optimizer** from your Start Menu or Desktop shortcut.
+3. For one-click full system optimization (`Full Tweak`, Registry/Services, Driver API & Power Plans), click **Run as Admin** inside the app or launch SCAR Optimizer as Administrator.
+
+### 3. Verify Download Integrity (Optional)
+You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
+```powershell
+Get-FileHash ".\SCAR.Optimizer_1.0.0_x64-setup.exe" -Algorithm SHA256
 ```
-Or double-click `Run_SCAR_Optimizer_Dev.bat`.
 
-### Build Release Installers
-```bash
-npm run build:installer
-```
-Or double-click `Build_SCAR_Optimizer_Installers.bat`. This compiles the production frontend and Rust binary, generates the NSIS `.exe` and WiX `.msi` bundles, and automatically copies each artifact into `FOR INSTALL/EXE`, `FOR INSTALL/MSI`, and `FOR INSTALL/PORTABLE`.
-
-### Run Backend Tests
-```bash
-cd src-tauri
-cargo test --lib
-```
+### System Requirements
+- **OS:** Windows 10 (64-bit) or Windows 11 (64-bit)
+- **Runtime:** Microsoft Edge WebView2 (pre-installed on Windows 10/11)
+- **Updates:** Automatic built-in update check on startup with direct in-app installation from official GitHub Releases.
 
 ---
 
@@ -135,7 +139,7 @@ cargo test --lib
 - Added 6-language localization (`ar`, `en`, `fr`, `de`, `tr`, `es`) with RTL/LTR support and NSIS pre-install language selection.
 - Added **Graphite** UI redesign with **Dark**, **Light**, and **System Default** themes.
 - Added **Start with Windows**, **Keep launcher running when closed** (System Tray), and silent minimized startup on Windows boot.
-- Added automated installer packaging into `FOR INSTALL/{EXE,MSI,PORTABLE}`.
+- Added automated hardened Windows installer packaging (`EXE` + `MSI` + `SHA256SUMS.txt`).
 - Added **Check for Updates** sidebar menu action with Rust semver checker (`UPDATE_CHECK_URL` ready for GitHub Releases or custom JSON manifests).
 - Added **GPU Tweaks** module with native NVIDIA NVAPI DRS, AMD Adrenalin UMD, and Intel Arc driver optimization across 3 hardware-calibrated plans, live thermal/throttle guards, ReBAR & AI driver readiness checks, optional MPO fix, VBIOS-clamped AIB Power Limit slider, and one-click backup/restore.
 - Added **Network Tweaks** module with active Ethernet/Wi-Fi detection, concurrent live Gaming Ping/Jitter/DNS benchmark, 3 safe reversible plans (Nagle Off, QoS 0%, EEE/LSO/RSS/Interrupt Moderation, Wi-Fi Anti-Spike Guard), automatic backup/restore, and Winsock repair.
