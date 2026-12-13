@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.2.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.2.1`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -121,7 +121,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.2.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.2.1_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -134,6 +134,9 @@ Get-FileHash ".\SCAR.Optimizer_1.2.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.2.1 (Hotfix)
+- **Bug Fix — Direct In-App Update Elevation (`os error 740`):** Fixed an issue where launching the downloaded `perMachine` `.exe` installer from a non-elevated instance failed with `ERROR_ELEVATION_REQUIRED (os error 740)`; the updater now invokes Windows UAC cleanly (`Start-Process -Verb RunAs` with `CREATE_NO_WINDOW`) and handles UAC cancellation gracefully.
 
 ### v1.2.0
 - Added **Startup Welcome Modal** (`100% Free` badge, developer credit, Anti-Scam Notice, direct **Contact SCAR on Discord** + **Copy Link** buttons, 5-second auto-close with pause-on-hover, **Don't show again** checkbox, and a **Show Welcome Screen** shortcut in Settings) in all 6 languages.
