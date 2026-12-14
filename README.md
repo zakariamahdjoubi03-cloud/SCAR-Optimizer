@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.3.2`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.4.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -90,7 +90,13 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 - **Before & After Benchmark Report + Can My PC Run It? (`Est. FPS`):** Save a **Before** baseline snapshot inside **Full Tweak** to compare real RAM, process count, and optimization score gains after tweaking, plus live hardware-calibrated **1080p / 1440p FPS estimates** on every game card in **Games Library**.
 - **Smart Health Alerts & Drivers/BIOS Health Check:** Automatic alerts inside **System Resources** for GPU temp `≥ 85°C`, `C:` drive `≥ 90%` full, or RAM `≥ 90%`, plus a **Drivers & BIOS Health Check** card with official vendor download links.
 
-### 14. Desktop Polish, Languages & Windows Integration
+### 14. Input Lag, Display Toolkit, Privacy Shield, Power Studio & Repair Center
+- **Peripherals & Input Lag + Display & Hz Toolkit (`Input & Display`):** Reversible 1:1 Raw Mouse curve, fast keyboard repeat, accessibility hotkey disable, safe HID queues, **Live Mouse Polling Rate Tester (`125Hz – 8000Hz`)**, **Live Monitor Hz Test**, `ms-settings:display` shortcut, and full-screen **Dead Pixel Checker**.
+- **Privacy & Telemetry Shield + SCAR Ultimate Power Studio (`Privacy & Power`):** Individual reversible Windows telemetry/advertising/activity/location toggles with 1-click Max Privacy, plus 1-click installation & management of the custom **SCAR Gaming Ultimate** power plan.
+- **Windows Repair Toolbox + Unified Backup Center (`Repair & Backups`):** 1-click `SFC /scannow`, `DISM /RestoreHealth`, Microsoft Store `wsreset`, Icon Cache reset, full Network Stack repair, manual Restore Point creation, and a unified view of all JSON snapshots & Windows Restore Points with **Prune Old Snapshots**.
+- **Large Files Finder (`> 500 MB`) & Global Hotkey (`Ctrl+Shift+G`):** Built into **System Cleaner** to inspect the top 20 largest user files safely, plus `Ctrl+Shift+G` for instant Gaming Mode + Standby RAM trim.
+
+### 15. Desktop Polish, Languages & Windows Integration
 - **6 Languages with Full RTL/LTR Support:** **Arabic (`ar`)**, **English (`en`)**, **French (`fr`)**, **German (`de`)**, **Turkish (`tr`)**, and **Spanish (`es`)** — including a pre-install language selector in the Windows NSIS installer that carries over automatically on first launch.
 - **Dark, Light & System Default Themes:** Clean Graphite desktop interface supporting **Dark**, **Light**, and automatic **System Default** theme switching.
 - **Windows Startup & System Tray:** Supports **Start with Windows** and **Keep launcher running when closed** (minimizes to System Tray on close, and starts silently minimized in the tray after a PC restart when both options are enabled).
@@ -128,7 +134,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.3.2_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.4.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -141,6 +147,12 @@ Get-FileHash ".\SCAR.Optimizer_1.3.2_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.4.0
+- **New — Input & Display Hub (`Input & Display`):** Reversible 1:1 Raw Mouse curve, fast keyboard repeat, accessibility hotkey disable, safe HID queues, **Live Mouse Polling Rate Tester (`125Hz – 8000Hz`)**, **Live Monitor Hz Test**, `ms-settings:display` shortcut, and full-screen **Dead Pixel Checker**.
+- **New — Privacy & Power Hub (`Privacy & Power`):** Individual reversible Windows Privacy & Telemetry toggles + 1-click **SCAR Gaming Ultimate** custom power plan studio.
+- **New — Repair & Backups Hub (`Repair & Backups`):** 1-click `SFC /scannow`, `DISM /RestoreHealth`, Microsoft Store `wsreset`, Icon Cache & Network Stack repair, manual Restore Point creation, plus a unified **Backup & Restore Center** across all 8 snapshot buckets & Windows Restore Points.
+- **New — Large Files Finder (`> 500 MB`) & Global Hotkey (`Ctrl+Shift+G`):** Safe read-only inspection of the top 20 largest user files inside **System Cleaner**, plus `Ctrl+Shift+G` for instant Gaming Mode + Standby RAM trim.
 
 ### v1.3.2
 - **Update — Post-Update "What's New" Modal (6 Languages):** Automatically displays release highlights once on the first launch after upgrading, complete with **Try It Now** quick-jump shortcuts, collapsible **Previous Versions** history, and a **What's New** shortcut in Settings (smartly avoiding overlap with the Welcome Modal).
