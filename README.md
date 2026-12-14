@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.2.2`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.3.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -83,7 +83,14 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 - **Universal Win32 + Microsoft Store (UWP) Discovery:** Scans all Windows Uninstall Registry hives (`HKLM`, `WOW6432Node`, `HKCU`) plus non-framework Microsoft Store apps with size, publisher, version, install date, **Windows Bloatware** tagging, **Broken Entry** detection, and one-click **Open Folder**.
 - **2-Stage Revo-Style Uninstall & Safe Leftover Cleanup:** Auto-closes running processes before uninstalling, supports batch uninstall with optional **System Restore Point**, then scans and previews leftover folders and `HKCU\Software` registry keys before deleting — while strictly protecting **Microsoft Store**, **Windows Security**, **WebView2**, **GPU/Audio/LAN Drivers**, **VC++ / .NET Runtimes**, and **SCAR Optimizer**.
 
-### 13. Desktop Polish, Languages & Windows Integration
+### 13. Startup Manager, Deep System Cleaner, Quick Profiles & Health Checks
+- **Quick Profile Switcher (`Gaming` / `Streaming` / `Quiet-Work`):** Instant top-bar mode switcher that activates High/Ultimate Performance + Standby RAM trim (closing heavy browsers in Gaming Mode, protecting OBS & Discord in Streaming Mode, or restoring Balanced thermals in Quiet/Work Mode).
+- **Startup & Boot Manager (`Startup Manager`):** Scans Windows `HKCU`/`HKLM`/`WOW6432Node` Run keys and Startup folders with **High/Medium/Low** boot impact tags, native reversible `StartupApproved` toggle, and hard OS/Driver/SCAR protection.
+- **Deep Junk & Cache Cleaner (`System Cleaner`):** Previewable cleanup for Windows/User Temp, GPU/DirectX Shader Caches, Windows Update Download Cache, Crash Dumps, Recycle Bin (optional), and **Browser Caches Only** (strictly protecting passwords, cookies, and history).
+- **Before & After Benchmark Report + Can My PC Run It? (`Est. FPS`):** Save a **Before** baseline snapshot inside **Full Tweak** to compare real RAM, process count, and optimization score gains after tweaking, plus live hardware-calibrated **1080p / 1440p FPS estimates** on every game card in **Games Library**.
+- **Smart Health Alerts & Drivers/BIOS Health Check:** Automatic alerts inside **System Resources** for GPU temp `≥ 85°C`, `C:` drive `≥ 90%` full, or RAM `≥ 90%`, plus a **Drivers & BIOS Health Check** card with official vendor download links.
+
+### 14. Desktop Polish, Languages & Windows Integration
 - **6 Languages with Full RTL/LTR Support:** **Arabic (`ar`)**, **English (`en`)**, **French (`fr`)**, **German (`de`)**, **Turkish (`tr`)**, and **Spanish (`es`)** — including a pre-install language selector in the Windows NSIS installer that carries over automatically on first launch.
 - **Dark, Light & System Default Themes:** Clean Graphite desktop interface supporting **Dark**, **Light**, and automatic **System Default** theme switching.
 - **Windows Startup & System Tray:** Supports **Start with Windows** and **Keep launcher running when closed** (minimizes to System Tray on close, and starts silently minimized in the tray after a PC restart when both options are enabled).
@@ -121,7 +128,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.2.2_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.3.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -134,6 +141,17 @@ Get-FileHash ".\SCAR.Optimizer_1.2.2_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.3.0
+- **New — Quick Profile Switcher (`Gaming` / `Streaming` / `Quiet-Work`):** Instant top-bar mode switcher for High/Ultimate Performance + Standby RAM trim (closing heavy browsers in Gaming Mode, protecting OBS & Discord in Streaming Mode, or restoring Balanced thermals in Quiet/Work Mode).
+- **New — Startup & Boot Manager (`Startup Manager`):** Scans `HKCU`/`HKLM`/`WOW6432Node` Run keys and Startup folders with boot impact tags, native reversible `StartupApproved` toggle, and hard OS/Driver/SCAR protection.
+- **New — Deep Junk & Cache Cleaner (`System Cleaner`):** Previewable cleanup for Windows/User Temp, GPU/DirectX Shader Caches, Windows Update Cache, Crash Dumps, Recycle Bin (optional), and Browser Caches only (passwords, cookies & history 100% safe).
+- **New — Before & After Benchmark Report + Can My PC Run It? (`Est. 1080p / 1440p FPS`):** Save a **Before** baseline inside **Full Tweak** to compare real RAM/Process/Score gains after tweaking, plus live hardware-calibrated FPS estimates on every game card in **Games Library**.
+- **New — Smart Health Alerts & Drivers/BIOS Health Check:** Automatic alerts in **System Resources** for GPU temp `≥ 85°C`, `C:` `≥ 90%` full, or RAM `≥ 90%`, plus a **Drivers & BIOS Health Check** card with official vendor download links.
+- **Performance & UI Fixes:**
+  - Dramatically accelerated startup scanning via persistent static hardware cache (`hw_probe_cache.json`), instant `localStorage` hydration (<50ms), parallel Rust threads (`std::thread::scope`), and parallel frontend startup (`Promise.all`).
+  - Added `React.lazy()` Code-Splitting across all 14 panels for faster startup and lower RAM usage.
+  - Fixed sidebar and top header bar so they remain permanently anchored while scrolling long pages.
 
 ### v1.2.2 (Hotfix)
 - **Bug Fix — Automatic Administrator Launch (`requireAdministrator`):** Embedded an official Windows Application Manifest requesting Administrator privileges on launch for release builds, permanently resolving update elevation issues (`os error 740`) and eliminating repeated UAC prompts across all optimization pillars.
