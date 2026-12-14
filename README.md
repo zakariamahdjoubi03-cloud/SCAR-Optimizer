@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.3.1`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.3.2`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -95,7 +95,7 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 - **Dark, Light & System Default Themes:** Clean Graphite desktop interface supporting **Dark**, **Light**, and automatic **System Default** theme switching.
 - **Windows Startup & System Tray:** Supports **Start with Windows** and **Keep launcher running when closed** (minimizes to System Tray on close, and starts silently minimized in the tray after a PC restart when both options are enabled).
 - **Automatic Startup Update Check & Mandatory In-App Updater:** Automatically checks for newer versions on launch (`UPDATE_CHECK_URL` connected to GitHub Releases API); if an update is available, a mandatory update screen prevents using outdated builds and downloads & launches the new installer directly inside the app with a live progress bar.
-- **Startup Welcome Modal (5s Auto-Close):** Displays a compact 6-language welcome dialog confirming SCAR Optimizer is **100% Free** (with an anti-scam notice and direct Discord support/feedback link + copy button), auto-closing after 5 seconds (pauses on hover) or manually, with a **"Don't show again"** preference and a shortcut in Settings.
+- **Startup Welcome Modal (5s Auto-Close) & Post-Update "What's New" Modal:** Displays a 6-language welcome dialog confirming SCAR Optimizer is **100% Free** (with anti-scam notice and Discord links) for new users, and automatically displays a **"What's New"** release-highlights popup once on the very first launch after upgrading (with **Try It Now** quick-jump shortcuts, collapsible **Previous Versions** history, and a Settings shortcut).
 
 ---
 
@@ -128,7 +128,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.3.1_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.3.2_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -141,6 +141,9 @@ Get-FileHash ".\SCAR.Optimizer_1.3.1_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.3.2
+- **Update — Post-Update "What's New" Modal (6 Languages):** Automatically displays release highlights once on the first launch after upgrading, complete with **Try It Now** quick-jump shortcuts, collapsible **Previous Versions** history, and a **What's New** shortcut in Settings (smartly avoiding overlap with the Welcome Modal).
 
 ### v1.3.1 (Hotfix)
 - **Bug Fix — Duplicate Installations on Update:** Added automatic pre-install integrity verification (`≥ 1 MB`) and silent cleanup of any previous SCAR Optimizer installation (legacy `AppData\Local` EXE, `Program Files` EXE, or MSI) plus duplicate shortcuts and temporary update files during both in-app updates and manual `.exe` installs, while strictly preserving user settings and backup snapshots.
