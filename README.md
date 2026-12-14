@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.3.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.3.1`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -128,7 +128,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.3.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.3.1_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -141,6 +141,9 @@ Get-FileHash ".\SCAR.Optimizer_1.3.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.3.1 (Hotfix)
+- **Bug Fix — Duplicate Installations on Update:** Added automatic pre-install integrity verification (`≥ 1 MB`) and silent cleanup of any previous SCAR Optimizer installation (legacy `AppData\Local` EXE, `Program Files` EXE, or MSI) plus duplicate shortcuts and temporary update files during both in-app updates and manual `.exe` installs, while strictly preserving user settings and backup snapshots.
 
 ### v1.3.0
 - **New — Quick Profile Switcher (`Gaming` / `Streaming` / `Quiet-Work`):** Instant top-bar mode switcher for High/Ultimate Performance + Standby RAM trim (closing heavy browsers in Gaming Mode, protecting OBS & Discord in Streaming Mode, or restoring Balanced thermals in Quiet/Work Mode).
