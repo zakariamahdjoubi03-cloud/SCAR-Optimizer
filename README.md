@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.4.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.4.1`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -134,7 +134,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.4.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.4.1_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -147,6 +147,10 @@ Get-FileHash ".\SCAR.Optimizer_1.4.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.4.1
+- **Update — 9-Pillar Full Tweak:** Expanded **Full Tweak** from 6 to 9 toggleable pillars (3×3 grid) by adding **Input & Peripherals**, **Privacy & Power**, and **System Cleaner** with full Plan 1 / Plan 2 / Plan 3 scaling and **Restore All Defaults**.
+- **Update — `SCAR Power Balanced` Power Plan:** Added the custom **SCAR Power Balanced** plan for daily **Quiet / Work** mode and **Full Tweak Plan 1**, with 1-click install/activate/remove controls in **Power Studio**.
 
 ### v1.4.0
 - **New — Input & Display Hub (`Input & Display`):** Reversible 1:1 Raw Mouse curve, fast keyboard repeat, accessibility hotkey disable, safe HID queues, **Live Mouse Polling Rate Tester (`125Hz – 8000Hz`)**, **Live Monitor Hz Test**, `ms-settings:display` shortcut, and full-screen **Dead Pixel Checker**.
