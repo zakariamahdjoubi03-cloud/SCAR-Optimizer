@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.5.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.6.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -135,7 +135,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.5.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.6.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -148,6 +148,16 @@ Get-FileHash ".\SCAR.Optimizer_1.5.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.6.0
+- **New — Complete Help & Tweaks Guide Modal (`Help` in Top Bar & `Ctrl+K`):** Searchable two-pane bilingual (Arabic + English) encyclopedia explaining all 18 sections and every single tweak, setting, real impact, and safety guard.
+- **New — Instant `0ms` Tab Switching (Universal SWR Panel Cache):** Eliminated repeated scanning waits across all tweaker, cleaner, startup, input, privacy, and repair tabs via instant memory + `localStorage` hydration.
+- **New — Per-Game Launch Profiles & 1-Click `Boost & Launch`:** Configure Power Plan, Trim RAM, and Close Browsers per game in **Games Library** and launch boosted in one click.
+- **New — `Force Uninstall` & `Orphan Leftover Hunter`:** Force-remove stubborn/broken apps with full 6-category root leftover scan, and discover large orphaned folders left over from apps uninstalled in the past.
+- **New — Live Game Server Ping Tester (EU & Middle East):** Measure real Ping & Jitter to **CS2, Valorant, Fortnite, League of Legends, Apex Legends & Warzone** servers inside **Network Tweaks**.
+- **New — Gaming Launcher Caches, `WinSxS` Cleanup & Duplicate Files Finder (`> 50 MB`):** Safe Discord/Steam/Epic/Unreal cache cleaning, optional DISM `WinSxS` cleanup, and duplicate large-file detection in **System Cleaner**.
+- **New — Right-Click Context Menu Manager, Scheduled Auto-Maintenance & Live Thermal/Wattage Monitor:** Reversibly manage Windows Explorer right-click entries, schedule silent cache + SSD ReTrim maintenance in Settings, and view live GPU Wattage (`W`) & Thermal Throttle alerts in **Live Monitor**.
+- **New — `Ctrl+K` Command Palette, Global Toast Notifications & Persistent `App Installer`:** Instant search across tabs/games/actions, live background toasts, persistent `App Installer` state across tab switches, and unified silent PowerShell execution across all tweakers.
 
 ### v1.5.0
 - **New — Root-Level Deep App Uninstaller (6-Category Scanner):** Stops running app services/processes before removal, executes Win32/MSI/Inno/NSIS/UWP uninstallers cleanly without repeated PowerShell UAC prompts, and deep-scans leftovers across **Folders**, **Temp/Cache**, **Windows Services**, **Registry (`HKCU`/`HKLM`/`WOW6432Node`/`Run`)**, **Shortcuts**, and **Scheduled Tasks**.
