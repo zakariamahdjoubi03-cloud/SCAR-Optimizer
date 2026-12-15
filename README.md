@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.4.1`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.5.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -81,7 +81,8 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 
 ### 12. Deep App Uninstaller & Leftover Cleaner (`App Uninstaller`)
 - **Universal Win32 + Microsoft Store (UWP) Discovery:** Scans all Windows Uninstall Registry hives (`HKLM`, `WOW6432Node`, `HKCU`) plus non-framework Microsoft Store apps with size, publisher, version, install date, **Windows Bloatware** tagging, **Broken Entry** detection, and one-click **Open Folder**.
-- **2-Stage Revo-Style Uninstall & Safe Leftover Cleanup:** Auto-closes running processes before uninstalling, supports batch uninstall with optional **System Restore Point**, then scans and previews leftover folders and `HKCU\Software` registry keys before deleting — while strictly protecting **Microsoft Store**, **Windows Security**, **WebView2**, **GPU/Audio/LAN Drivers**, **VC++ / .NET Runtimes**, and **SCAR Optimizer**.
+- **Root-Level 6-Category Deep Leftover Scanner:** Automatically stops running app services/processes before removal, executes Win32/MSI/Inno/NSIS/UWP uninstallers silently in the background without UAC spam, and scans leftovers across **Folders**, **Temp & Cache**, **Windows Services**, **Registry (`HKCU` / `HKLM` / `WOW6432Node` / `Run`)**, **Shortcuts**, and **Scheduled Tasks** — while strictly protecting **Microsoft Store**, **Windows Security**, **WebView2**, **GPU/Audio/LAN Drivers**, **VC++ / .NET Runtimes**, and **SCAR Optimizer**.
+- **Persistent Background State & Sticky Action Bar:** Switching tabs mid-uninstall preserves live progress and all discovered leftovers, and a floating sticky bottom bar keeps **Uninstall Selected** accessible anywhere while scrolling long lists.
 
 ### 13. Startup Manager, Deep System Cleaner, Quick Profiles & Health Checks
 - **Quick Profile Switcher (`Gaming` / `Streaming` / `Quiet-Work`):** Instant top-bar mode switcher that activates High/Ultimate Performance + Standby RAM trim (closing heavy browsers in Gaming Mode, protecting OBS & Discord in Streaming Mode, or restoring Balanced thermals in Quiet/Work Mode).
@@ -99,8 +100,9 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 ### 15. Desktop Polish, Languages & Windows Integration
 - **6 Languages with Full RTL/LTR Support:** **Arabic (`ar`)**, **English (`en`)**, **French (`fr`)**, **German (`de`)**, **Turkish (`tr`)**, and **Spanish (`es`)** — including a pre-install language selector in the Windows NSIS installer that carries over automatically on first launch.
 - **Dark, Light & System Default Themes:** Clean Graphite desktop interface supporting **Dark**, **Light**, and automatic **System Default** theme switching.
-- **Windows Startup & System Tray:** Supports **Start with Windows** and **Keep launcher running when closed** (minimizes to System Tray on close, and starts silently minimized in the tray after a PC restart when both options are enabled).
-- **Automatic Startup Update Check & Mandatory In-App Updater:** Automatically checks for newer versions on launch (`UPDATE_CHECK_URL` connected to GitHub Releases API); if an update is available, a mandatory update screen prevents using outdated builds and downloads & launches the new installer directly inside the app with a live progress bar.
+- **Windows Startup & Rich System Tray Quick Menu:** Supports **Start with Windows**, **Keep launcher running when closed**, native Windows global hotkey **`Ctrl+Shift+G`** (works even inside fullscreen games via Win32 `RegisterHotKey`), and instant Tray right-click actions (**Gaming Mode**, **SCAR Power Balanced**, **Clean RAM Now**, **Open**).
+- **Verified SHA-256 Auto-Updater & Post-Format Profile Export/Import:** Automatically verifies downloaded updates against official GitHub `SHA256SUMS.txt` before replacing old versions, plus 1-click **Export / Import Full PC Profile (`.scar.json`)** in Settings for fast post-format restores.
+- **Smart Game Auto-Booster & Disk Space Analyzer:** Automatically switches to **SCAR Gaming Ultimate** + Standby RAM trim when a game launches and restores **SCAR Power Balanced** when it exits, plus a visual **Disk Space Analyzer** (Top 10 folders on `C:`) inside **System Cleaner**.
 - **Startup Welcome Modal (5s Auto-Close) & Post-Update "What's New" Modal:** Displays a 6-language welcome dialog confirming SCAR Optimizer is **100% Free** (with anti-scam notice and Discord links) for new users, and automatically displays a **"What's New"** release-highlights popup once on the very first launch after upgrading (with **Try It Now** quick-jump shortcuts, collapsible **Previous Versions** history, and a Settings shortcut).
 
 ---
@@ -122,19 +124,18 @@ Works universally across all GPUs (dedicated & integrated) and **all PC game gen
 
 ### 1. Download Official Installer
 Download the latest official release from **[GitHub Releases](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)**:
-- **EXE Installer (Recommended — includes 6-language setup):** `SCAR.Optimizer_x.x.x_x64-setup.exe`
-- **MSI Installer (Windows Installer package):** `SCAR.Optimizer_x.x.x_x64_en-US.msi`
+- **EXE Installer (Official 6-language setup):** `SCAR.Optimizer_x.x.x_x64-setup.exe`
 - **Checksums:** `SHA256SUMS.txt`
 
 ### 2. Install & Launch
-1. Run the downloaded `.exe` (or `.msi`) installer and select your preferred language (`العربية`, `English`, `Français`, `Deutsch`, `Türkçe`, or `Español`).
-2. Launch **SCAR Optimizer** from your Start Menu or Desktop shortcut.
-3. For one-click full system optimization (`Full Tweak`, Registry/Services, Driver API & Power Plans), click **Run as Admin** inside the app or launch SCAR Optimizer as Administrator.
+1. Run the downloaded `.exe` installer and select your preferred language (`العربية`, `English`, `Français`, `Deutsch`, `Türkçe`, or `Español`).
+2. Launch **SCAR Optimizer** from your Start Menu or Desktop shortcut (automatically elevates as Administrator).
+3. Future updates are detected automatically on launch and installed cleanly in-app with SHA-256 verification.
 
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.4.1_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.5.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -147,6 +148,15 @@ Get-FileHash ".\SCAR.Optimizer_1.4.1_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.5.0
+- **New — Root-Level Deep App Uninstaller (6-Category Scanner):** Stops running app services/processes before removal, executes Win32/MSI/Inno/NSIS/UWP uninstallers cleanly without repeated PowerShell UAC prompts, and deep-scans leftovers across **Folders**, **Temp/Cache**, **Windows Services**, **Registry (`HKCU`/`HKLM`/`WOW6432Node`/`Run`)**, **Shortcuts**, and **Scheduled Tasks**.
+- **New — Persistent Background Uninstaller & Sticky Floating Action Bar:** Switching tabs during uninstall or leftover review preserves live progress and all discovered leftovers, plus a floating bottom bar keeps **Uninstall Selected** accessible while scrolling long lists.
+- **New — Official SCAR Optimizer Brand Icon:** New metallic gear & lightning icon embedded across Windows `.exe`, Taskbar, Title Bar, System Tray, Sidebar, Splash Screen, and Modals.
+- **New — Native Win32 Global Hotkey (`Ctrl+Shift+G`) & Rich System Tray Quick Menu:** Instant Gaming Mode boost even inside fullscreen games, plus tray quick actions for **Gaming Mode**, **SCAR Power Balanced**, and **Clean RAM Now**.
+- **New — Smart Game Auto-Booster & Disk Space Analyzer:** Automatically activates **SCAR Gaming Ultimate** + Standby RAM trim on game launch (restoring **SCAR Power Balanced** on exit), plus a Top-10 `C:` folder visualizer in **System Cleaner**.
+- **New — Verified SHA-256 Auto-Updater & Post-Format Profile Export/Import (`.scar.json`):** Cryptographically verifies downloaded updates against `SHA256SUMS.txt` before launching, and supports 1-click full PC profile backup/restore in Settings.
+- **Update — Complete 6-Language Localization & Fixes:** Full 6-language translations across all panels, fixed **Open Folder** for paths containing spaces (`/select,`), and switched to **EXE-only (`NSIS`)** releases.
 
 ### v1.4.1
 - **Update — 9-Pillar Full Tweak:** Expanded **Full Tweak** from 6 to 9 toggleable pillars (3×3 grid) by adding **Input & Peripherals**, **Privacy & Power**, and **System Cleaner** with full Plan 1 / Plan 2 / Plan 3 scaling and **Restore All Defaults**.
