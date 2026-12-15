@@ -8,7 +8,7 @@
 
 **SCAR Optimizer** is a lightweight Windows desktop application built with **Tauri v2**, **Rust**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It analyzes your PC hardware, scans your installed games across major launchers, monitors active gameplay with near-zero overhead, tunes Windows/CPU/RAM/GPU/Storage/Network settings safely, and optimizes game graphics across all genres to get the best possible visual quality and smooth frame rates for your exact machine.
 
-> **Download Latest Release (`v1.6.0`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+> **Download Latest Release (`v1.6.1`):** [GitHub Releases — SCAR-Optimizer](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 
 ---
 
@@ -135,7 +135,7 @@ Download the latest official release from **[GitHub Releases](https://github.com
 ### 3. Verify Download Integrity (Optional)
 You can verify your installer against the official `SHA256SUMS.txt` file from the release page using PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.6.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.6.1_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -148,6 +148,12 @@ Get-FileHash ".\SCAR.Optimizer_1.6.0_x64-setup.exe" -Algorithm SHA256
 ## Changelog & Future Additions
 
 > **Maintainer Note:** Update this section and the relevant sections under **Key Features** whenever new features or improvements are added to SCAR Optimizer.
+
+### v1.6.1 (Maintenance & Polish Update)
+- **Update — Full 6-Language Complete Help Guide (`AR / EN / FR / DE / TR / ES`):** Complete Help modal header, all 18 sections, overviews, and individual tweak cards now automatically follow all 6 app languages.
+- **Update — Live CPU & NVMe SSD Temperatures:** Added lightweight 5s-cached CPU & NVMe SSD temperature readouts to **Live Monitor** alongside GPU Temp, Wattage (`W`), and Thermal Throttle alerts.
+- **Update — Safe `Recycle` Action in Duplicate Files Finder:** Marks the first copy as `Keep` and lets you safely move extra duplicate copies to the Windows Recycle Bin in 1 click.
+- **Fixes & Performance:** Auto-invalidate panel cache after **Full Tweak**, **Restore All**, and **Import Profile**; lazy-loaded `HelpModal`, `WhatsNewModal`, and `CommandPalette` with vendor chunk splitting (`-120 kB` smaller main bundle); faster first-time **Network Tweaks** scan; and unified 6-language translations across all `v1.6` labels.
 
 ### v1.6.0
 - **New — Complete Help & Tweaks Guide Modal (`Help` in Top Bar & `Ctrl+K`):** Searchable two-pane bilingual (Arabic + English) encyclopedia explaining all 18 sections and every single tweak, setting, real impact, and safety guard.
