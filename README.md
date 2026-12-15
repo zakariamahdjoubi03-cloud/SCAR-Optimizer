@@ -12,8 +12,8 @@
 
 **All-in-One Windows, Hardware, Network & Gaming Performance Suite — Built for Maximum FPS, Ultra-Low Latency, and 100% Safety.**
 
-[![Latest Release](https://img.shields.io/github/v/release/zakariamahdjoubi03-cloud/SCAR-Optimizer?style=for-the-badge&color=22c55e&label=Latest%20Release)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/zakariamahdjoubi03-cloud/SCAR-Optimizer/total?style=for-the-badge&color=3b82f6&label=Downloads)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases)
+[![Latest Release](https://img.shields.io/github/v/release/zakariamahdjoubi03-cloud/SCAR-Optimizer?style=for-the-badge&color=22c55e&label=Latest%20Release&v=1.6.2)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zakariamahdjoubi03-cloud/SCAR-Optimizer/total?style=for-the-badge&color=3b82f6&label=Downloads&v=1.6.2)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 [![Price](https://img.shields.io/badge/Price-100%25%20Free-22c55e?style=for-the-badge)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-6%20(AR%2FEN%2FFR%2FDE%2FTR%2FES)-8b5cf6?style=for-the-badge)](#supported-languages)
