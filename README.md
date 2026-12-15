@@ -116,17 +116,17 @@
 
 ### 1. Download Official Installer
 Download the latest release from **[GitHub Releases](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)**:
-- **Official 6-Language Windows Installer:** `SCAR.Optimizer_1.6.1_x64-setup.exe`
+- **Official 6-Language Windows Installer:** `SCAR.Optimizer_1.6.2_x64-setup.exe`
 - **SHA-256 Checksum File:** `SHA256SUMS.txt`
 
 ### 2. Install & Launch
-1. Run `SCAR.Optimizer_1.6.1_x64-setup.exe` and choose your preferred language (`العربية`, `English`, `Français`, `Deutsch`, `Türkçe`, or `Español`).
+1. Run `SCAR.Optimizer_1.6.2_x64-setup.exe` and choose your preferred language (`العربية`, `English`, `Français`, `Deutsch`, `Türkçe`, or `Español`).
 2. Launch **SCAR Optimizer** from your Desktop or Start Menu shortcut (automatically launches elevated as Administrator so all tweaks, uninstalls, and updates run silently).
 
 ### 3. Verify Download Integrity (Optional)
 Compare the downloaded file hash against `SHA256SUMS.txt` in PowerShell:
 ```powershell
-Get-FileHash ".\SCAR.Optimizer_1.6.1_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SCAR.Optimizer_1.6.2_x64-setup.exe" -Algorithm SHA256
 ```
 
 ### System Requirements
@@ -146,7 +146,16 @@ SCAR Optimizer features full interface, installer, and Help Guide localization i
 ## Release History
 
 <details open>
-<summary><strong>v1.6.1 (Latest — Maintenance & Polish Update)</strong></summary>
+<summary><strong>v1.6.2 (Latest — Diagnostics, Ping Delta & 6-Language Command Palette)</strong></summary>
+
+- **1-Click `Copy Diagnostics` for Discord Support:** Added inside **Complete Help** to copy a privacy-safe hardware, OS, driver, and SCAR version summary in 1 click.
+- **`Before → After` Ping Delta in Game Servers Ping:** Stores baseline ping automatically and highlights exact ms gains next to each game server after applying Network Tweaks.
+- **Full 6-Language `Ctrl+K` Command Palette:** Localized placeholder, empty state, and category labels across all 6 languages (`ar / en / fr / de / tr / es`).
+
+</details>
+
+<details>
+<summary><strong>v1.6.1 — Full 6-Language Help Guide, Live CPU/SSD Temps & Safe Recycle</strong></summary>
 
 - **Full 6-Language Complete Help Guide (`AR / EN / FR / DE / TR / ES`):** Header, search, all 18 sections, overviews, and individual tweak cards automatically follow the active app language.
 - **Live CPU & NVMe SSD Temperatures:** Lightweight 5s-cached CPU & NVMe SSD temperature readouts added to **Live Monitor** alongside GPU Temp, Wattage (`W`), and Thermal Throttle alerts.
