@@ -12,8 +12,8 @@
 
 **All-in-One Windows, Hardware, Network & Gaming Performance Suite — Built for Maximum FPS, Ultra-Low Latency, and 100% Safety.**
 
-[![Latest Release](https://img.shields.io/github/v/release/zakariamahdjoubi03-cloud/SCAR-Optimizer?style=for-the-badge&color=22c55e&label=Latest%20Release&v=1.7.0)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/zakariamahdjoubi03-cloud/SCAR-Optimizer/total?style=for-the-badge&color=3b82f6&label=Downloads&v=1.7.0)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases)
+[![Latest Release](https://img.shields.io/github/v/release/zakariamahdjoubi03-cloud/SCAR-Optimizer?style=for-the-badge&color=22c55e&label=Latest%20Release&v=1.7.1)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zakariamahdjoubi03-cloud/SCAR-Optimizer/total?style=for-the-badge&color=3b82f6&label=Downloads&v=1.7.1)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 [![Price](https://img.shields.io/badge/Price-100%25%20Free-22c55e?style=for-the-badge)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-6%20(AR%2FEN%2FFR%2FDE%2FTR%2FES)-8b5cf6?style=for-the-badge)](#supported-languages)
@@ -146,7 +146,17 @@ SCAR Optimizer features full interface, installer, and Help Guide localization i
 ## Release History
 
 <details open>
-<summary><strong>v1.7.0 (Latest — HyperGlass, Save Vault, Bandwidth Hog Detector & Gaming Session History)</strong></summary>
+<summary><strong>v1.7.1 (Latest — Floating Performance HUD Overlay & Native ETW-DXGI FPS Engine)</strong></summary>
+
+- **Floating Performance HUD Overlay (`Ctrl+Shift+O`):** Always-on-top, draggable HUD usable anytime on Desktop or In-Game with a unified 3-step keybind (`Quick → Detailed → Hide`), System Tray toggle, Corner selector (`TL / TR / BL / BR`), and **Click-Through (In-Game)** mode.
+- **Native Windows ETW-DXGI Per-Process FPS Engine:** Measures true per-process **FPS**, **Frametime (`ms`)**, and **`1% Low`** for the currently focused foreground game or app (DX9/DX10/DX11/DX12/Vulkan/Chrome) with zero DLL injection — 100% anti-cheat safe.
+- **Expanded Hardware Telemetry:** Non-blocking **CPU Temp (`°C`) & Power (`W`)**, **RAM `used / total GB`** bar, and **Render → Display resolution** readout.
+- **Localization Cleanup:** Fixed leftover hardcoded Arabic strings in **Live Monitor** and **Games Library** across all 6 languages.
+
+</details>
+
+<details>
+<summary><strong>v1.7.0 — HyperGlass, Save Vault, Bandwidth Hog Detector & Gaming Session History</strong></summary>
 
 - **HyperGlass Mode (Native Windows Frosted Glass):** Optional frosted-glass window theme (**OFF by default**) with a 1-click toggle in the Top Bar & Settings, zero-flicker **Glass Intensity (`15%–100%`)** slider, Dark/Light sync, and clean solid titlebar restore when OFF.
 - **Live Bandwidth & Ping Hog Detector (`Network Tweaks`):** Scans active background apps holding TCP connections & I/O bandwidth with safe 1-click closing before matches.
