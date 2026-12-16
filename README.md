@@ -1,4 +1,4 @@
-<!--
+﻿<!--
   Copyright (c) 2026 scar. All rights reserved.
   Discord (Primary): https://discord.com/users/989509070908174406
   Discord (Backup):  https://discord.com/users/771828783874572338
@@ -12,8 +12,8 @@
 
 **All-in-One Windows, Hardware, Network & Gaming Performance Suite — Built for Maximum FPS, Ultra-Low Latency, and 100% Safety.**
 
-[![Latest Release](https://img.shields.io/github/v/release/zakariamahdjoubi03-cloud/SCAR-Optimizer?style=for-the-badge&color=22c55e&label=Latest%20Release&v=1.6.2)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/zakariamahdjoubi03-cloud/SCAR-Optimizer/total?style=for-the-badge&color=3b82f6&label=Downloads&v=1.6.2)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases)
+[![Latest Release](https://img.shields.io/github/v/release/zakariamahdjoubi03-cloud/SCAR-Optimizer?style=for-the-badge&color=22c55e&label=Latest%20Release&v=1.7.0)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zakariamahdjoubi03-cloud/SCAR-Optimizer/total?style=for-the-badge&color=3b82f6&label=Downloads&v=1.7.0)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 [![Price](https://img.shields.io/badge/Price-100%25%20Free-22c55e?style=for-the-badge)](https://github.com/zakariamahdjoubi03-cloud/SCAR-Optimizer/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-6%20(AR%2FEN%2FFR%2FDE%2FTR%2FES)-8b5cf6?style=for-the-badge)](#supported-languages)
@@ -146,7 +146,20 @@ SCAR Optimizer features full interface, installer, and Help Guide localization i
 ## Release History
 
 <details open>
-<summary><strong>v1.6.2 (Latest — Diagnostics, Ping Delta & 6-Language Command Palette)</strong></summary>
+<summary><strong>v1.7.0 (Latest — HyperGlass, Save Vault, Bandwidth Hog Detector & Gaming Session History)</strong></summary>
+
+- **HyperGlass Mode (Native Windows Frosted Glass):** Optional frosted-glass window theme (**OFF by default**) with a 1-click toggle in the Top Bar & Settings, zero-flicker **Glass Intensity (`15%–100%`)** slider, Dark/Light sync, and clean solid titlebar restore when OFF.
+- **Live Bandwidth & Ping Hog Detector (`Network Tweaks`):** Scans active background apps holding TCP connections & I/O bandwidth with safe 1-click closing before matches.
+- **Game Save Backup Vault (`Repair & Backups → Save Vault`):** Auto-discovers game save folders (`Saved Games` & `Documents\My Games`) and archives them into timestamped `.zip` backups in 1 click.
+- **Old GPU Drivers Cleaner (`System Cleaner`):** Cleans extracted old NVIDIA & AMD driver installer caches (`C:\NVIDIA`, `C:\AMD`, `Installer2`, `Downloader`) while leaving active drivers 100% untouched.
+- **Audio Ducking Off & `1ms` Game Timer Resolution (`Input & Display`):** Disables Windows Communications Audio Ducking and toggles native `winmm.dll` `1ms` multimedia timer resolution.
+- **Laptop `Battery Saver Pro` Quick Profile:** 4th Quick Profile (`Battery`) in the top bar activating Windows Power Saver + Standby RAM trim.
+- **Gaming Session History & AMD/Intel GPU Temp Fallback (`Live Monitor`):** Automatically records your last 20 monitored sessions (duration, avg/max GPU temp, avg RAM %, throttling) with thermal fallback when `nvidia-smi` is absent.
+
+</details>
+
+<details>
+<summary><strong>v1.6.2 — Diagnostics, Ping Delta & 6-Language Command Palette</strong></summary>
 
 - **1-Click `Copy Diagnostics` for Discord Support:** Added inside **Complete Help** to copy a privacy-safe hardware, OS, driver, and SCAR version summary in 1 click.
 - **`Before → After` Ping Delta in Game Servers Ping:** Stores baseline ping automatically and highlights exact ms gains next to each game server after applying Network Tweaks.
@@ -207,3 +220,4 @@ Have a bug report, feature suggestion, or need help? Reach out directly on Disco
 - **Discord (Primary):** https://discord.com/users/989509070908174406
 - **Discord (Backup):** https://discord.com/users/771828783874572338
 - **Copyright:** `Copyright (c) 2026 scar. All rights reserved.`
+
